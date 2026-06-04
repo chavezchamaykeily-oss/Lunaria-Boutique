@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lunaria Boutique 💜</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ICONO CARRITO -->
+
+<div class="cart-icon" onclick="openCart()">
+
+🛒 <span id="cartCount">0</span>
+
+</div>
+
+<!-- HEADER -->
+
+<header>
+
+<img src="logo.png" class="logo">
+
+<h1>
+
+Lunaria Boutique 💜
+
+</h1>
+
+<p>
+
+Moda femenina elegante ✨
+
+</p>
+
+</header>
+
+<!-- MENU -->
+
+<nav>
+
+<a href="#inicio">Inicio</a>
+
+<a href="#coleccion">Colección</a>
+
+<a href="#login">Ingresar</a>
+
+<a href="#contacto">Contacto</a>
+
+<a href="#" onclick="openCart()">🛒 Carrito</a>
+
+</nav>
+
+<!-- PRODUCTOS -->
+
+<section id="inicio">
+
+<div class="wrapper">
+
+<div class="track">
+
+<!-- PRODUCTO 1 -->
+
+<div class="card">
+
+<span class="sale">Nuevo</span>
+
+<img src="ropa1.jpg">
+
+<div class="info">
+
+<h3>Toffee Stripe Duo</h3>
+
+<p class="new">S/ 119.90</p>
+
+<button class="details-btn"
+onclick="openProduct(
+'Toffee Stripe Duo',
+'S/ 119.90',
+'ropa1.jpg'
+)">
+
+Ver detalle
+
+</button>
+
+<button class="cart-btn"
+onclick="addToCart(
+'Toffee Stripe Duo'
+)">
+
++ Agregar al carrito 🛒
+
+</button>
+
+</div>
+
+</div>
+
+<!-- PRODUCTO 2 -->
+
+<div class="card">
+
+<img src="ropa2.jpg">
+
+<div class="info">
+
+<h3>Camel Rib Set</h3>
+
+<p class="new">S/ 139.90</p>
+
+<button class="details-btn"
+onclick="openProduct(
+'Camel Rib Set',
+'S/ 139.90',
+'ropa2.jpg'
+)">
+
+Ver detalle
+
+</button>
+
+<button class="cart-btn"
+onclick="addToCart(
+'Camel Rib Set'
+)">
+
++ Agregar al carrito 🛒
+
+</button>
+
+</div>
+
+</div>
+
+<!-- PRODUCTO 3 -->
+
+<div class="card">
+
+<span class="sale">
+
+Oferta
+
+</span>
+
+<img src="ropa3.jpg">
+
+<div class="info">
+
+<h3>Set Romance Encaje</h3>
+
+<p class="new">S/ 165.00</p>
+
+<button class="details-btn"
+onclick="openProduct(
+'Set Romance Encaje',
+'S/ 165.00',
+'ropa3.jpg'
+)">
+
+Ver detalle
+
+</button>
+
+<button class="cart-btn"
+onclick="addToCart(
+'Set Romance Encaje'
+)">
+
++ Agregar al carrito 🛒
+
+</button>
+
+</div>
+
+</div>
+
+<!-- PRODUCTOS 4 AL 15 -->
+
+<div class="card">
+<img src="ropa4.jpg">
+<div class="info">
+<h3>Sky Blue Rib Set</h3>
+<p class="new">S/ 145.00</p>
+<button class="details-btn"
+onclick="openProduct(
+'Sky Blue Rib Set',
+'S/ 145.00',
+'ropa4.jpg'
+)">
+Ver detalle
+</button>
+<button class="cart-btn"
+onclick="addToCart(
+'Sky Blue Rib Set'
+)">
++ Agregar al carrito 🛒
+</button>
+</div>
+</div>
+
+<div class="card">
+<img src="ropa5.jpg">
+<div class="info">
+<h3>Falda Bombacha</h3>
+<p class="new">S/ 90.00</p>
+<button class="details-btn"
+onclick="openProduct(
+'Falda Bombacha',
+'S/ 90.00',
+'ropa5.jpg'
+)">
+Ver detalle
+</button>
+<button class="cart-btn"
+onclick="addToCart(
+'Falda Bombacha'
+)">
++ Agregar al carrito 🛒
+</button>
+</div>
+</div>
+
+<div class="card">
+<img src="ropa6.jpg">
+<div class="info">
+<h3>Pant Satin Básica</h3>
+<p class="new">S/ 120.00</p>
+<button class="details-btn"
+onclick="openProduct(
+'Pant Satin Básica',
+'S/ 120.00',
+'ropa6.jpg'
+)">
+Ver detalle
+</button>
+<button class="cart-btn"
+onclick="addToCart(
+'Pant Satin Básica'
+)">
++ Agregar al carrito 🛒
+</button>
+</div>
+</div>
+
+<div class="card">
+<img src="ropa7.jpg">
+<div class="info">
+<h3>Strapples Globo</h3>
+<p class="new">S/ 125.90</p>
+<button class="details-btn"
+onclick="openProduct(
+'Strapples Globo',
+'S/ 125.90',
+'ropa7.jpg'
+)">
+Ver detalle
+</button>
+<button class="cart-btn"
+onclick="addToCart(
+'Strapples Globo'
+)">
++ Agregar al carrito 🛒
+</button>
+</div>
+</div>
+
+<div class="card">
+<img src="ropa8.jpg">
+<div class="info">
+<h3>Merlot Elegance</h3>
+<p class="new">S/ 99.90</p>
+<button class="details-btn"
+onclick="openProduct(
+'Merlot Elegance',
+'S/ 99.90',
+'ropa8.jpg'
+)">
+Ver detalle
+</button>
+<button class="cart-btn"
+onclick="addToCart(
+'Merlot Elegance'
+)">
++ Agregar al carrito 🛒
+</button>
+</div>
+</div>
+
+<div class="card">
+<img src="ropa9.jpg">
+<div class="info">
+<h3>Sandstone Chic</h3>
+<p class="new">S/ 89.90</p>
+<button class="details-btn"
+onclick="openProduct(
+'Sandstone Chic',
+'S/ 89.90',
+'ropa9.jpg'
+)">
+Ver detalle
+</button>
+<button class="cart-btn"
+onclick="addToCart(
+'Sandstone Chic'
+)">
++ Agregar al carrito 🛒
+</button>
+</div>
+</div>
+
+<div class="card">
+<img src="ropa10.jpg">
+<div class="info">
+<h3>Modern Look</h3>
+<p class="new">S/ 135.90</p>
+<button class="details-btn"
+onclick="openProduct(
+'Modern Look',
+'S/ 135.90',
+'ropa10.jpg'
+)">
+Ver detalle
+</button>
+<button class="cart-btn"
+onclick="addToCart(
+'Modern Look'
+)">
++ Agregar al carrito 🛒
+</button>
+</div>
+</div>
+
+<div class="card">
+<img src="ropa11.jpg">
+<div class="info">
+<h3>Outfits Semana</h3>
+<p class="new">S/ 149.90</p>
+<button class="details-btn"
+onclick="openProduct(
+'Outfits Semana',
+'S/ 149.90',
+'ropa11.jpg'
+)">
+Ver detalle
+</button>
+<button class="cart-btn"
+onclick="addToCart(
+'Outfits Semana'
+)">
++ Agregar al carrito 🛒
+</button>
+</div>
+</div>
+
+<div class="card">
+<img src="ropa12.jpg">
+<div class="info">
+<h3>Vainilla Cream</h3>
+<p class="new">S/ 109.90</p>
+<button class="details-btn"
+onclick="openProduct(
+'Vainilla Cream',
+'S/ 109.90',
+'ropa12.jpg'
+)">
+Ver detalle
+</button>
+<button class="cart-btn"
+onclick="addToCart(
+'Vainilla Cream'
+)">
++ Agregar al carrito 🛒
+</button>
+</div>
+</div>
+
+<div class="card">
+<img src="ropa13.jpg">
+<div class="info">
+<h3>Set Ninfa Blanco</h3>
+<p class="new">S/ 120.90</p>
+<button class="details-btn"
+onclick="openProduct(
+'Set Ninfa Blanco',
+'S/ 120.90',
+'ropa13.jpg'
+)">
+Ver detalle
+</button>
+<button class="cart-btn"
+onclick="addToCart(
+'Set Ninfa Blanco'
+)">
++ Agregar al carrito 🛒
+</button>
+</div>
+</div>
+
+<div class="card">
+<img src="ropa14.jpg">
+<div class="info">
+<h3>Classic Onyx</h3>
+<p class="new">S/ 130.90</p>
+<button class="details-btn"
+onclick="openProduct(
+'Classic Onyx',
+'S/ 130.90',
+'ropa14.jpg'
+)">
+Ver detalle
+</button>
+<button class="cart-btn"
+onclick="addToCart(
+'Classic Onyx'
+)">
++ Agregar al carrito 🛒
+</button>
+</div>
+</div>
+
+<div class="card">
+<img src="ropa15.jpg">
+<div class="info">
+<h3>Midnight Stripe</h3>
+<p class="new">S/ 159.90</p>
+<button class="details-btn"
+onclick="openProduct(
+'Midnight Stripe',
+'S/ 159.90',
+'ropa15.jpg'
+)">
+Ver detalle
+</button>
+<button class="cart-btn"
+onclick="addToCart(
+'Midnight Stripe'
+)">
++ Agregar al carrito 🛒
+</button>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- VIDEO -->
+
+<section id="coleccion" class="collection">
+
+<h2>
+
+✨ Nueva Colección ✨
+
+</h2>
+
+<div class="video-box">
+
+<video controls autoplay muted loop>
+
+<source src="video.mp4"
+type="video/mp4">
+
+</video>
+
+</div>
+
+</section>
+
+<!-- LOGIN -->
+
+<section id="login"
+class="login-section">
+
+<div class="login-box">
+
+<h2>
+
+Bienvenida 💜
+
+</h2>
+
+<p>
+
+Ingresa a tu cuenta Lunaria
+
+</p>
+
+<input type="email"
+placeholder="Correo electrónico">
+
+<input type="password"
+placeholder="Contraseña">
+
+<button>
+
+Ingresar
+
+</button>
+
+<div class="remember">
+
+<input type="checkbox">
+
+<span>
+
+Mantener cuenta iniciada
+
+</span>
+
+</div>
+
+<p class="register">
+
+¿No tienes cuenta?
+
+<a href="#">
+
+Regístrate
+
+</a>
+
+</p>
+
+</div>
+
+</section>
+
+<!-- CONTACTO -->
+
+<section id="contacto"
+class="contact-section">
+
+<h2>
+
+📍 Contacto
+
+</h2>
+
+<div class="social-icons">
+
+<a href="#">
+<i class="fab fa-facebook-f"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-facebook-messenger"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-tiktok"></i>
+</a>
+
+<a href="https://wa.me/51926993292"
+target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+</div>
+
+<div class="contact-info">
+
+<p>
+
+📱 WhatsApp:
+926 993 292
+
+</p>
+
+<p>
+
+📷 Instagram:
+@lunariaboutique.pe
+
+</p>
+
+<p>
+
+🎵 TikTok:
+@lunariafashion
+
+</p>
+
+<p>
+
+📘 Facebook:
+Lunaria Boutique
+
+</p>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+© 2026 Lunaria Boutique 💜
+
+</footer>
+
+<!-- MODAL PRODUCTO -->
+
+<div id="productModal"
+class="product-modal">
+
+<span class="close-modal"
+onclick="closeProduct()">
+
+&times;
+
+</span>
+
+<div class="product-content">
+
+<div class="product-left">
+
+<img id="modalImg">
+
+</div>
+
+<div class="product-right">
+
+<div class="tag">
+
+Nuevo
+
+</div>
+
+<h1 id="modalTitle"></h1>
+
+<h2 id="modalPrice"></h2>
+
+<p class="shipping">
+
+Precio en soles.
+Envíos a todo el Perú.
+
+</p>
+
+<p class="description">
+
+Conjunto elegante
+de moda juvenil
+con diseño moderno
+y tela premium.
+
+</p>
+
+<div class="details">
+
+<div class="row">
+
+<span>Modelo</span>
+
+<p>
+
+Conjunto moderno
+
+</p>
+
+</div>
+
+<div class="row">
+
+<span>Tipo de tela</span>
+
+<p>
+
+Algodón premium
+
+</p>
+
+</div>
+
+<div class="row">
+
+<span>Colores</span>
+
+<p>
+
+Variados
+
+</p>
+
+</div>
+
+</div>
+
+<h3>
+
+Talla:
+
+</h3>
+
+<div class="sizes">
+
+<div class="size">S</div>
+
+<div class="size">M</div>
+
+<div class="size">L</div>
+
+<div class="size">XL</div>
+
+</div>
+
+<div class="actions">
+
+<button class="buy-btn"
+onclick="addToCart(document.getElementById('modalTitle').innerText)">
+
+🛒 Agregar
+
+</button>
+
+<a href="https://wa.me/51926993292"
+target="_blank"
+class="wa-btn">
+
+💬 WhatsApp
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PANEL CARRITO -->
+
+<div id="cartPanel"
+class="cart-panel">
+
+<h2>
+
+🛒 Tu carrito
+
+</h2>
+
+<div id="emptyCart">
+
+Tu carrito está vacío 🛒
+
+</div>
+
+<button onclick="openCart()">
+
+Cerrar
+
+</button>
+
+</div>
+
+<script>
+
+let cart = 0;
+
+let cartItems = [];
+
+function openProduct(
+title,
+price,
+img
+){
+
+document.getElementById(
+"productModal"
+).style.display = "flex";
+
+document.getElementById(
+"modalTitle"
+).innerText = title;
+
+document.getElementById(
+"modalPrice"
+).innerText = price;
+
+document.getElementById(
+"modalImg"
+).src = img;
+
+}
+
+function closeProduct(){
+
+document.getElementById(
+"productModal"
+).style.display = "none";
+
+}
+
+function addToCart(product){
+
+cart++;
+
+cartItems.push(product);
+
+document.getElementById(
+"cartCount"
+).innerText = cart;
+
+document.getElementById(
+"emptyCart"
+).innerHTML =
+
+cartItems.map(item =>
+
+"🛍️ " + item
+
+).join("<br><br>");
+
+}
+
+function openCart(){
+
+document.getElementById(
+"cartPanel"
+).classList.toggle(
+"showCart"
+);
+
+}
+
+</script>
+
+</body>
+
+</html>
